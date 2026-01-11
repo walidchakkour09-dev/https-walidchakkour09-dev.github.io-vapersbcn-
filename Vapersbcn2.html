@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vapers BCN</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      background: #0f0f0f;
+      color: #ffffff;
+    }
+    header {
+      background: linear-gradient(135deg, #7c00ff, #00e5ff);
+      padding: 30px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.1rem;
+    }
+    nav {
+      background: #111;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #00e5ff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .product {
+      background: #1a1a1a;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.6);
+    }
+    .product img {
+      width: 100%;
+      max-height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+    .product h3 {
+      margin: 10px 0;
+    }
+    .product p {
+      font-size: 0.95rem;
+      color: #ccc;
+    }
+    .buy-btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #00e5ff;
+      color: #000;
+      text-decoration: none;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+    .buy-btn:hover {
+      background: #7c00ff;
+      color: #fff;
+    }
+    .contact {
+      margin-top: 60px;
+      background: #151515;
+      padding: 30px;
+      border-radius: 10px;
+    }
+    .contact h2 {
+      text-align: center;
+    }
+    footer {
+      margin-top: 60px;
+      text-align: center;
+      padding: 20px;
+      background: #0b0b0b;
+      font-size: 0.9rem;
+      color: #777;
+    }
+    footer a {
+      color:#00e5ff; 
+      text-decoration:none; 
+      font-weight:bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Vapers BCN</h1>
+    <p>Los mejores vapers al mejor precio en Barcelona</p>
+  </header>
+
+  <nav>
+    <a href="#productos">Productos</a>
+    <a href="#contacto">Comprar</a>
+    <a href="https://instagram.com/bcn.vape.shop" target="_blank">Instagram</a>
+    <a href="https://vapersbcn.com" target="_blank">vapersbcn</a>
+  </nav>
+
+  <div class="container" id="productos">
+    <h2>Nuestros Vapers</h2>
+    <div class="products">
+
+      <!-- MR GOODIE -->
+      <div class="product">
+        <img src="https://static.24hvape.com/wp-content/uploads/2024/06/10091534/24H-vape-Mr.Goodie-20000-Puffs-MrGoodie-20000Puffs.jpg.webp" alt="Mr. Goodie">
+        <h3>Mr. Goodie</h3>
+        <p>Alta calidad · Hasta 20.000 puffs</p>
+        <p><strong>Precio: 12€</strong></p>
+        <a class="buy-btn" href="https://instagram.com/bcn.vape.shop" target="_blank">Comprar</a>
+      </div>
+
+      <!-- VAPER SHISHA -->
+      <div class="product">
+        <img src="https://www.darnashop.fr/18338-thickbox_default/hookah-air-fumytech.jpg" alt="Vaper Shisha">
+        <h3>Vaper Shisha</h3>
+        <p>Experiencia shisha · Vapor intenso</p>
+        <p><strong>Precio: 17€</strong></p>
+        <a class="buy-btn" href="https://instagram.com/bcn.vape.shop" target="_blank">Comprar</a>
+      </div>
+
+      <!-- WASPE -->
+      <div class="product">
+        <img src="https://es.teesxvape.com/wp-content/uploads/2025/10/WASPE-Aiviou-150000.jpg" alt="Waspe">
+        <h3>Waspe</h3>
+        <p>Modelos disponibles hasta 150.000 puffs</p>
+        <p><strong>Precio: 12€</strong></p>
+        <a class="buy-btn" href="https://instagram.com/bcn.vape.shop" target="_blank">Comprar</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="container contact" id="contacto">
+    <h2>Comprar / Contacto</h2>
+    <p style="text-align:center">
+      Contáctanos directamente por Instagram: 
+      <a href="https://instagram.com/bcn.vape.shop" target="_blank">@bcn.vape.shop</a>
+    </p>
+  </div>
+
+  <footer>
+    <p>Síguenos en Instagram:</p>
+    <p>
+      <a href="https://instagram.com/bcn.vape.shop" target="_blank">@bcn.vape.shop</a>
+    </p>
+    © 2026 Vapers BCN · Todos los derechos reservados
+  </footer>
+
+</body>
+</html>
+
